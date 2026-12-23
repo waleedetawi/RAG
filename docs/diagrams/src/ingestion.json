@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "diagram_type": "dataflow",
+ "meta": {
+  "title": "FaunaGraph data pipeline",
+  "locale": "en",
+  "output": "docs/diagrams/ingestion.html",
+  "quality_profile": "showcase"
+ },
+ "stages": [
+  {
+   "label": "Sources"
+  },
+  {
+   "label": "Extract"
+  },
+  {
+   "label": "Join"
+  },
+  {
+   "label": "Prepare"
+  },
+  {
+   "label": "Stores"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "col",
+   "type": "external",
+   "label": "Catalogue of Life",
+   "sublabel": "Species tree",
+   "stage": 0
+  },
+  {
+   "id": "wd",
+   "type": "external",
+   "label": "Wikidata",
+   "sublabel": "Status, breeds, photos",
+   "stage": 0
+  },
+  {
+   "id": "wp",
+   "type": "external",
+   "label": "Wikipedia",
+   "sublabel": "Article text",
+   "stage": 0
+  },
+  {
+   "id": "tree",
+   "type": "backend",
+   "label": "Tree tables",
+   "sublabel": "Names, places, food",
+   "stage": 1
+  },
+  {
+   "id": "facts",
+   "type": "backend",
+   "label": "Fact files",
+   "sublabel": "One per property",
+   "stage": 1
+  },
+  {
+   "id": "filter",
+   "type": "backend",
+   "label": "Article filter",
+   "sublabel": "Part by part",
+   "stage": 1
+  },
+  {
+   "id": "match",
+   "type": "security",
+   "label": "Match animals",
+   "sublabel": "ID, name, group check",
+   "stage": 2
+  },
+  {
+   "id": "chunk",
+   "type": "backend",
+   "label": "Chunker",
+   "sublabel": "Section aware",
+   "stage": 2
+  },
+  {
+   "id": "number",
+   "type": "backend",
+   "label": "Number the tree",
+   "sublabel": "A group is a range",
+   "stage": 3
+  },
+  {
+   "id": "embed",
+   "type": "backend",
+   "label": "Embedder",
+   "sublabel": "Local CPU model",
+   "stage": 3
+  },
+  {
+   "id": "neo",
+   "type": "database",
+   "label": "Neo4j",
+   "sublabel": "Family tree",
+   "stage": 4
+  },
+  {
+   "id": "qd",
+   "type": "database",
+   "label": "Qdrant",
+   "sublabel": "Passages",
+   "stage": 4
+  }
+ ],
+ "flows": [
+  {
+   "id": "f1",
+   "from": "col",
+   "to": "tree",
+   "label": "species",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f2",
+   "from": "wd",
+   "to": "facts",
+   "label": "facts",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f3",
+   "from": "wp",
+   "to": "filter",
+   "label": "articles",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f4",
+   "from": "tree",
+   "to": "match",
+   "label": "tree",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f5",
+   "from": "facts",
+   "to": "match",
+   "label": "names + IDs",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f6",
+   "from": "filter",
+   "to": "chunk",
+   "label": "animals only",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f7",
+   "from": "match",
+   "to": "number",
+   "label": "one tree",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f8",
+   "from": "chunk",
+   "to": "embed",
+   "label": "passages",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f9",
+   "from": "number",
+   "to": "embed",
+   "label": "animal + place"
+  },
+  {
+   "id": "f10",
+   "from": "number",
+   "to": "neo",
+   "label": "animals",
+   "variant": "emphasis"
+  },
+  {
+   "id": "f11",
+   "from": "embed",
+   "to": "qd",
+   "label": "vectors + BM25",
+   "variant": "emphasis"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "Names are not enough",
+   "items": [
+    "Anthophila is both the bees and a genus of moths, so a match by name must also be in the right order or class."
+   ]
+  },
+  {
+   "dot": "emerald",
+   "title": "Safe to interrupt",
+   "items": [
+    "Every step saves its work. A restart continues from the last finished part."
+   ]
+  }
+ ]
+}

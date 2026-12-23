@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "count species-well-known-1",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the order Isopoda does the database list?",
+    "answers": [
+      "11155"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-2",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of Old World porcupine (Hystricidae, a family) does the database list?",
+    "answers": [
+      "11"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-3",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of New World warbler (Parulidae, a family) does the database list?",
+    "answers": [
+      "119"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-4",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the family Cheirogaleidae does the database list?",
+    "answers": [
+      "36"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-5",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the genus Aquila does the database list?",
+    "answers": [
+      "11"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-6",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of Seahorse (Hippocampus, a genus) does the database list?",
+    "answers": [
+      "46"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-7",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the order Perciformes does the database list?",
+    "answers": [
+      "3308"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-8",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of Sandpiper (Scolopacidae, a family) does the database list?",
+    "answers": [
+      "92"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-9",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of Passerine (Passeriformes, a order) does the database list?",
+    "answers": [
+      "6531"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-10",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the family Falconidae does the database list?",
+    "answers": [
+      "63"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-11",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the family Motacillidae does the database list?",
+    "answers": [
+      "67"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-well-known-12",
+    "category": "count species",
+    "fame": "well-known",
+    "question": "How many living species of the family Cricetidae does the database list?",
+    "answers": [
+      "693"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-1",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Tanager (Thraupidae) are critically endangered?",
+    "answers": [
+      "Cherry-throated tanager|Nemosia rourei",
+      "Gough finch|Rowettia goughensis",
+      "Wilkins's finch|Nesospiza wilkinsi"
+    ],
+    "need": 3,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-2",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Salmo are critically endangered?",
+    "answers": [
+      "Kezenoi-Am trout|Salmo ezenami",
+      "Sevan trout|Salmo ischchan",
+      "Salmo balcanicus|Salmo balcanicus",
+      "Fibreno trout|Salmo fibreni",
+      "Isli trout|Salmo viridis"
+    ],
+    "need": 5,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-3",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Sparidae are critically endangered?",
+    "answers": [
+      "Daggerhead seabream|Chrysoblephus cristiceps",
+      "Red steenbras|Petrus rupestris"
+    ],
+    "need": 2,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-4",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Amazon parrot (Amazona) are critically endangered?",
+    "answers": [
+      "Imperial amazon|Amazona imperialis",
+      "Yellow-naped amazon|Amazona auropalliata",
+      "Puerto Rican amazon|Amazona vittata"
+    ],
+    "need": 3,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-5",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Carnivora are critically endangered?",
+    "answers": [
+      "European mink|Mustela lutreola",
+      "Cozumel raccoon|Procyon pygmaeus",
+      "Malabar large-spotted civet|Viverra civettina"
+    ],
+    "need": 3,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-6",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Corvus are critically endangered?",
+    "answers": [
+      "Mariana crow|Corvus kubaryi",
+      "Banggai crow|Corvus unicolor"
+    ],
+    "need": 2,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-7",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Squirrel (Sciuridae) are critically endangered?",
+    "answers": [
+      "Vancouver Island marmot|Marmota vancouverensis",
+      "Speckled ground squirrel|Spermophilus suslicus",
+      "Namdapha flying squirrel|Biswamoyopterus biswasi"
+    ],
+    "need": 3,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-8",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Gobiidae are critically endangered?",
+    "answers": [
+      "Eviota ocellifer|Eviota ocellifer",
+      "Exyrias volcanus|Exyrias volcanus"
+    ],
+    "need": 2,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-9",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Coraciiformes are critically endangered?",
+    "answers": [
+      "Javan blue-banded kingfisher|Alcedo euryzona",
+      "Marquesan kingfisher|Todiramphus godeffroyi"
+    ],
+    "need": 2,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-10",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Stag beetle (Lucanidae) are critically endangered?",
+    "answers": [
+      "Colophon berrisfordi|Colophon berrisfordi",
+      "Colophon cassoni|Colophon cassoni",
+      "Colophon montisatris|Colophon montisatris",
+      "Colophon primosi|Colophon primosi"
+    ],
+    "need": 4,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-11",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Kingfisher (Alcedinidae) are critically endangered?",
+    "answers": [
+      "Javan blue-banded kingfisher|Alcedo euryzona",
+      "Marquesan kingfisher|Todiramphus godeffroyi"
+    ],
+    "need": 2,
+    "target": null
+  },
+  {
+    "id": "filter a group-well-known-12",
+    "category": "filter a group",
+    "fame": "well-known",
+    "question": "Which species of Sorex are critically endangered?",
+    "answers": [
+      "Sclater's shrew|Sorex sclateri",
+      "San Cristobal shrew|Sorex stizodon"
+    ],
+    "need": 2,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-1",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Bonobo and Lesser spotted woodpecker?",
+    "answers": [
+      "Tetrapod|Tetrapoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-2",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Boreal owl and Green sandpiper?",
+    "answers": [
+      "Bird|Aves"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-3",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Saker falcon and Red-throated loon?",
+    "answers": [
+      "Bird|Aves"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-4",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Impala and Common redstart?",
+    "answers": [
+      "Tetrapod|Tetrapoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-5",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Capybara and European hornet?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-6",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Wels catfish and Ethiopian wolf?",
+    "answers": [
+      "Osteichthyes|Osteichthyes"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-7",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Alpine swift and Common nightingale?",
+    "answers": [
+      "Bird|Aves"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-8",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Wolf and Horned lark?",
+    "answers": [
+      "Tetrapod|Tetrapoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-9",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Maned wolf and Taiga bean goose?",
+    "answers": [
+      "Tetrapod|Tetrapoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-10",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Atlantic puffin and Common loon?",
+    "answers": [
+      "Bird|Aves"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-11",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Common greenshank and Brown pelican?",
+    "answers": [
+      "Bird|Aves"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-well-known-12",
+    "category": "how two are related",
+    "fame": "well-known",
+    "question": "What is the smallest group that contains both Common swift and Western yellow wagtail?",
+    "answers": [
+      "Bird|Aves"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "description to animal-well-known-1",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which huge South American scavenging bird has a white neck ruff, broad white wing patches in males, a bare reddish head, and nests on high Andean cliffs?",
+    "answers": [
+      "Andean condor|Vultur gryphus"
+    ],
+    "need": 1,
+    "target": "5BSLM"
+  },
+  {
+    "id": "description to animal-well-known-2",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which bird is the largest living flamingo, with pink legs, red wing coverts, black flight feathers, and a pink bill with a black tip?",
+    "answers": [
+      "Greater flamingo|Phoenicopterus roseus"
+    ],
+    "need": 1,
+    "target": "4GKQ5"
+  },
+  {
+    "id": "description to animal-well-known-3",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which blue-crested, black-collared bird native to eastern North America hides acorns and has blue, black, and white barred wings and tail?",
+    "answers": [
+      "Blue jay|Cyanocitta cristata"
+    ],
+    "need": 1,
+    "target": "32NKH"
+  },
+  {
+    "id": "description to animal-well-known-4",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which huge Eurasian owl has orange eyes, prominent ear tufts, mottled tawny-and-dark plumage, and often nests on rocky cliff ledges?",
+    "answers": [
+      "Eurasian eagle-owl|Bubo bubo"
+    ],
+    "need": 1,
+    "target": "NKSD"
+  },
+  {
+    "id": "description to animal-well-known-5",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which Eurasian wader has red legs, a red bill tipped with black, marbled brown breeding plumage, and conspicuous white markings in flight?",
+    "answers": [
+      "Common redshank|Tringa totanus"
+    ],
+    "need": 1,
+    "target": "58VJH"
+  },
+  {
+    "id": "description to animal-well-known-6",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which solitary, powerful northern carnivore is known for killing prey much larger than itself and inhabiting boreal forests and tundra?",
+    "answers": [
+      "Wolverine|Gulo gulo"
+    ],
+    "need": 1,
+    "target": "3HLZN"
+  },
+  {
+    "id": "description to animal-well-known-7",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which small Eurasian bird has a black crown and nape, pale cheeks, and brown upperparts, and nests in tree hollows it enlarges?",
+    "answers": [
+      "Marsh tit|Poecile palustris"
+    ],
+    "need": 1,
+    "target": "4KSC9"
+  },
+  {
+    "id": "description to animal-well-known-8",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which tiny fruit-attracted insect has brick-red eyes, clear veined wings, and knob-like balancing structures behind them, and is widely used in genetics research?",
+    "answers": [
+      "Fruit fly|Drosophila melanogaster"
+    ],
+    "need": 1,
+    "target": "8BXCZ"
+  },
+  {
+    "id": "description to animal-well-known-9",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which large, widespread bird of prey has dark brown feathers, a golden nape, powerful talons, and nests on cliffs or other high places?",
+    "answers": [
+      "Golden eagle|Aquila chrysaetos"
+    ],
+    "need": 1,
+    "target": "FZLP"
+  },
+  {
+    "id": "description to animal-well-known-10",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which large, dark eagle migrates from southeastern Europe and Asia, favors woodland edges beside open plains, and has feathered legs?",
+    "answers": [
+      "Eastern imperial eagle|Aquila heliaca"
+    ],
+    "need": 1,
+    "target": "5W2DZ"
+  },
+  {
+    "id": "description to animal-well-known-11",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which animal has dexterous front paws, a dark facial mask, and a ringed tail, with grayish insulating fur and a reputation for intelligence?",
+    "answers": [
+      "Raccoon|Procyon lotor"
+    ],
+    "need": 1,
+    "target": "4MPXY"
+  },
+  {
+    "id": "description to animal-well-known-12",
+    "category": "description to animal",
+    "fame": "well-known",
+    "question": "Which medium-sized seabird breeds around the Arctic, then makes the animal kingdom’s longest migration to Antarctic waters and back, seeing two summers each year?",
+    "answers": [
+      "Arctic tern|Sterna paradisaea"
+    ],
+    "need": 1,
+    "target": "6ZSDC"
+  },
+  {
+    "id": "count species-lesser-known-1",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the family Polycitoridae does the database list?",
+    "answers": [
+      "199"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-2",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the family Tetraliidae does the database list?",
+    "answers": [
+      "12"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-3",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Hoplosauris does the database list?",
+    "answers": [
+      "14"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-4",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Cloniocerus does the database list?",
+    "answers": [
+      "9"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-5",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the family Acanthodrilidae does the database list?",
+    "answers": [
+      "273"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-6",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Dysaphis does the database list?",
+    "answers": [
+      "107"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-7",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Dolichoiulus does the database list?",
+    "answers": [
+      "64"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-8",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Acanthocyclops does the database list?",
+    "answers": [
+      "65"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-9",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the family Pseudodactylogyridae does the database list?",
+    "answers": [
+      "8"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-10",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Neoleptoneta does the database list?",
+    "answers": [
+      "8"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-11",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the genus Ozarchaea does the database list?",
+    "answers": [
+      "16"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "count species-lesser-known-12",
+    "category": "count species",
+    "fame": "lesser-known",
+    "question": "How many living species of the family Lecithasteridae does the database list?",
+    "answers": [
+      "62"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "filter a group-lesser-known-1",
+    "category": "filter a group",
+    "fame": "lesser-known",
+    "question": "Which species of Craterocephalus are critically endangered?",
+    "answers": [
+      "Murray hardyhead|Craterocephalus fluviatilis",
+      "Dalhousie hardyhead|Craterocephalus dalhousiensis",
+      "Kailola's hardyhead|Craterocephalus kailolae"
+    ],
+    "need": 3,
+    "target": null
+  },
+  {
+    "id": "filter a group-lesser-known-2",
+    "category": "filter a group",
+    "fame": "lesser-known",
+    "question": "Which species of Drepanosticta are critically endangered?",
+    "answers": [
+      "Drepanosticta furcata|Drepanosticta furcata",
+      "Drepanosticta makilingia|Drepanosticta makilingia",
+      "Drepanosticta trimaculata|Drepanosticta trimaculata"
+    ],
+    "need": 3,
+    "target": null
+  },
+  {
+    "id": "filter a group-lesser-known-3",
+    "category": "filter a group",
+    "fame": "lesser-known",
+    "question": "Which species of Omiodes are critically endangered?",
+    "answers": [
+      "Olaʻa banana hedyleptan moth|Omiodes euryprora",
+      "Telegraphic hedyleptan moth|Omiodes telegrapha",
+      "Omiodes maia|Omiodes maia",
+      "Laysan hedyleptan moth|Omiodes laysanensis",
+      "Oahu Swamp hedyleptan moth|Omiodes epicentra"
+    ],
+    "need": 5,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-1",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Merogomphus tamaracherriensis and Grubby?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-2",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Bombus dahlbomii and Selenocosmia crassipes?",
+    "answers": [
+      "Arthropod|Arthropoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-3",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Odostomia astricta and Reaper cuttlefish?",
+    "answers": [
+      "Mollusca|Mollusca"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-4",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Blueside darter and Eburneana wandae?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-5",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Purple land crab and Parotocinclus cearensis?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-6",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Duncker's pipefish and Dumont's bluetail?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-7",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Ctenolophus kolbei and Ceriantheopsis americana?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-8",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Hyperechia xylocopiformis and Ctenolophus pectinipalpis?",
+    "answers": [
+      "Arthropod|Arthropoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-9",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Notothenia magellanica and Misumena nigromaculata?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-10",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Ancistrus maculatus and Dahlica triquetrella?",
+    "answers": [
+      "Animal|Animalia"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-11",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Trachypepla nimbosa and Anasaitis canosus?",
+    "answers": [
+      "Arthropod|Arthropoda"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "how two are related-lesser-known-12",
+    "category": "how two are related",
+    "fame": "lesser-known",
+    "question": "What is the smallest group that contains both Falls acraea and Euphaedra wissmanni?",
+    "answers": [
+      "Nymphalidae|Nymphalidae"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "description to animal-lesser-known-1",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which tiny, shy Indo-Pacific reef fish ranges from yellow to brown, has a pinkish snout, and may have a yellow tail when brown?",
+    "answers": [
+      "Bugeye dottyback|Amsichthys knighti"
+    ],
+    "need": 1,
+    "target": "D8CM"
+  },
+  {
+    "id": "description to animal-lesser-known-2",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which Southeast Asian ant has no queen caste, with one fertile worker controlling reproduction and disabling other workers’ wing buds?",
+    "answers": [
+      "Diacamma rugosum|Diacamma rugosum"
+    ],
+    "need": 1,
+    "target": "6CP7L"
+  },
+  {
+    "id": "description to animal-lesser-known-3",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which New Zealand endemic moth has pale greyish-ochreous, intricately marked wings, an uncertain host plant, and a naturally uncommon conservation status?",
+    "answers": [
+      "Austrocidaria lithurga|Austrocidaria lithurga"
+    ],
+    "need": 1,
+    "target": "96286"
+  },
+  {
+    "id": "description to animal-lesser-known-4",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which tiny Pacific sea snail has an elongate-conic shell with six strongly sutured whorls, sinuous axial ribs, three spiral cords, and a broadly oval aperture?",
+    "answers": [
+      "Besla convexa|Besla convexa"
+    ],
+    "need": 1,
+    "target": "LN7P"
+  },
+  {
+    "id": "description to animal-lesser-known-5",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which reddish-pink reef fish from southern Africa has a slender blue bar below its eyes, a small black spot near its pectoral fin, and females that become males?",
+    "answers": [
+      "Slinger seabream|Chrysoblephus puniceus"
+    ],
+    "need": 1,
+    "target": "5YMB6"
+  },
+  {
+    "id": "description to animal-lesser-known-6",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which Chilean spider builds deep, open silk-lined burrows with collar-like entrances and has males distinguished by a bulb’s lateral keel bordering a concave area?",
+    "answers": [
+      "Acanthogonatus huaquen|Acanthogonatus huaquen"
+    ],
+    "need": 1,
+    "target": "8XNT"
+  },
+  {
+    "id": "description to animal-lesser-known-7",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which small tropical freshwater fish has an unbanded, eel-like body, dark brown-to-black back, pale underside, and hides by darting into sandy streambeds?",
+    "answers": [
+      "Java loach|Pangio oblonga"
+    ],
+    "need": 1,
+    "target": "6TL5D"
+  },
+  {
+    "id": "description to animal-lesser-known-8",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which shallow-water Caribbean sponge grows red or dark orange over massive corals, burrows into their skeletons, and has large rimmed openings and small raised papillae?",
+    "answers": [
+      "Cliona delitrix|Cliothosa delitrix"
+    ],
+    "need": 1,
+    "target": "86WSY"
+  },
+  {
+    "id": "description to animal-lesser-known-9",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which moth has wings often patterned like a snake’s face with a slightly open mouth, and males bear a fold of long erectile hairs on the hindwing?",
+    "answers": [
+      "Spirama retorta|Spirama retorta"
+    ],
+    "need": 1,
+    "target": "6ZBLC"
+  },
+  {
+    "id": "description to animal-lesser-known-10",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which small western Indo-Pacific crab has a nearly circular, bristly shell and carries a sponge—or sometimes a sea anemone—on its back for camouflage?",
+    "answers": [
+      "Dromia intermedia|Lauridromia intermedia"
+    ],
+    "need": 1,
+    "target": "3SMQ5"
+  },
+  {
+    "id": "description to animal-lesser-known-11",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which large African beetle has whitish wing covers with intricate black markings, a black Y-shaped horn in males, and powerful wings folded beneath its covers?",
+    "answers": [
+      "Goliathus regius|Goliathus regius"
+    ],
+    "need": 1,
+    "target": "7ZNCX"
+  },
+  {
+    "id": "description to animal-lesser-known-12",
+    "category": "description to animal",
+    "fame": "lesser-known",
+    "question": "Which rare New Caledonian gecko has a colorful mosaic pattern, broad toes, a prehensile tail, and gives birth to only one or two young yearly?",
+    "answers": [
+      "Tough-snouted giant gecko|Rhacodactylus trachycephalus"
+    ],
+    "need": 1,
+    "target": "4RX4V"
+  },
+  {
+    "id": "detail in the text-1",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What is the bullet ant's sting compared to in how it got its name?",
+    "answers": [
+      "shot|bullet|gunshot"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-2",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What do giant pandas mainly eat?",
+    "answers": [
+      "bamboo"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-3",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "Which chemical compound makes the Greenland shark's meat poisonous when fresh?",
+    "answers": [
+      "trimethylamine|tmao"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-4",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "How many hearts does an octopus have?",
+    "answers": [
+      "three|3"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-5",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What are the scales of a pangolin made of?",
+    "answers": [
+      "keratin"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-6",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "Which sense do platypuses use to find prey with their bills?",
+    "answers": [
+      "electroreception|electric|electrolocation"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-7",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What substance do honey bees make their combs from?",
+    "answers": [
+      "wax|beeswax"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-8",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "In which country do wild kiwi birds live?",
+    "answers": [
+      "new zealand"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-9",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What does the archerfish shoot at insects?",
+    "answers": [
+      "water"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-10",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What part of the axolotl's body can it grow back?",
+    "answers": [
+      "limb|limbs|tail|leg|legs|gills|brain"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-11",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What does the vampire bat feed on?",
+    "answers": [
+      "blood"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-12",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What is the leafcutter ant's main food grown on?",
+    "answers": [
+      "leaves|leaf|vegetation|plant"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-13",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What tree do koalas depend on for food?",
+    "answers": [
+      "eucalyptus|eucalypt|gum"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-14",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What is the narwhal's tusk?",
+    "answers": [
+      "tooth|canine|teeth"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-15",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What colour is a polar bear's skin under its fur?",
+    "answers": [
+      "black"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-16",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What does the bombardier beetle do to defend itself?",
+    "answers": [
+      "spray|sprays|ejects|hot|chemical"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-17",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What state can tardigrades enter to survive drying out?",
+    "answers": [
+      "cryptobiosis|anhydrobiosis|tun"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-18",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "Which island do wild lemurs come from?",
+    "answers": [
+      "madagascar"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-19",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What do emperor penguin males do with the egg?",
+    "answers": [
+      "incubate|incubates|incubating|feet"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "detail in the text-20",
+    "category": "detail in the text",
+    "fame": "",
+    "question": "What is the main prey of the giant anteater?",
+    "answers": [
+      "ants|ant|termites"
+    ],
+    "need": 1,
+    "target": null
+  },
+  {
+    "id": "no answer-1",
+    "category": "no answer",
+    "fame": "",
+    "question": "What do wild unicorns eat in winter?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-2",
+    "category": "no answer",
+    "fame": "",
+    "question": "How many species of dragon live in Wales?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-3",
+    "category": "no answer",
+    "fame": "",
+    "question": "Who discovered the purple desert penguin of Qatar?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-4",
+    "category": "no answer",
+    "fame": "",
+    "question": "What is the lifespan of the Jordanian snow leopard-frog?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-5",
+    "category": "no answer",
+    "fame": "",
+    "question": "Which animal won the 2031 World Bird of the Year award?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-6",
+    "category": "no answer",
+    "fame": "",
+    "question": "How many teeth does the flightless hummingbird of Malta have?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-7",
+    "category": "no answer",
+    "fame": "",
+    "question": "What is the phone number of the Galápagos tortoise breeding centre?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-8",
+    "category": "no answer",
+    "fame": "",
+    "question": "What colour are the eggs of the six-winged Amman pigeon?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-9",
+    "category": "no answer",
+    "fame": "",
+    "question": "Which species of ant can speak Arabic?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-10",
+    "category": "no answer",
+    "fame": "",
+    "question": "How much did my neighbour's cat weigh yesterday?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-11",
+    "category": "no answer",
+    "fame": "",
+    "question": "What will the population of African elephants be in 2050 exactly?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-12",
+    "category": "no answer",
+    "fame": "",
+    "question": "What is the top speed of the Atlantic sand unicorn whale?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-13",
+    "category": "no answer",
+    "fame": "",
+    "question": "Which shark lives in the freshwater lakes on Mars?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-14",
+    "category": "no answer",
+    "fame": "",
+    "question": "What does the Lebanese ice bear feed its cubs?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-15",
+    "category": "no answer",
+    "fame": "",
+    "question": "How many Sumatran tigers did the zoo in Atlantis have in 1950?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-16",
+    "category": "no answer",
+    "fame": "",
+    "question": "What is the scientific name of Bigfoot's pet dog?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-17",
+    "category": "no answer",
+    "fame": "",
+    "question": "Which emperor penguin became the mayor of Oslo?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-18",
+    "category": "no answer",
+    "fame": "",
+    "question": "How many legs does the ten-legged horse of Petra lose each year?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-19",
+    "category": "no answer",
+    "fame": "",
+    "question": "What is the wingspan of the giant flying hamster?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  },
+  {
+    "id": "no answer-20",
+    "category": "no answer",
+    "fame": "",
+    "question": "Which snake species was invented by Thomas Edison?",
+    "answers": [],
+    "need": 0,
+    "target": null
+  }
+]

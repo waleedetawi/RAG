@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "FaunaGraph system architecture",
+  "locale": "en",
+  "output": "docs/diagrams/architecture.html",
+  "quality_profile": "showcase"
+ },
+ "layout": {
+  "mode": "auto"
+ },
+ "components": [
+  {
+   "id": "ui",
+   "type": "frontend",
+   "label": "Web app",
+   "sublabel": "Answers, lists, proof"
+  },
+  {
+   "id": "api",
+   "type": "backend",
+   "label": "FastAPI",
+   "sublabel": "Streams answers"
+  },
+  {
+   "id": "orch",
+   "type": "backend",
+   "label": "LangGraph",
+   "sublabel": "Orchestrator"
+  },
+  {
+   "id": "tools",
+   "type": "backend",
+   "label": "LangChain tools",
+   "sublabel": "Four read-only tools"
+  },
+  {
+   "id": "local",
+   "type": "backend",
+   "label": "Local models",
+   "sublabel": "Embed + rerank on CPU"
+  },
+  {
+   "id": "qdrant",
+   "type": "database",
+   "label": "Qdrant",
+   "sublabel": "Saved Wikipedia text"
+  },
+  {
+   "id": "neo",
+   "type": "database",
+   "label": "Neo4j",
+   "sublabel": "Animal family tree"
+  },
+  {
+   "id": "sqlite",
+   "type": "database",
+   "label": "SQLite",
+   "sublabel": "Cache, cost, paused runs"
+  },
+  {
+   "id": "llm",
+   "type": "external",
+   "label": "OpenAI API",
+   "sublabel": "gpt-6-luna"
+  }
+ ],
+ "connections": [
+  {
+   "id": "ask",
+   "from": "ui",
+   "to": "api",
+   "label": "Question",
+   "variant": "emphasis"
+  },
+  {
+   "id": "run",
+   "from": "api",
+   "to": "orch",
+   "label": "Run graph",
+   "variant": "emphasis"
+  },
+  {
+   "id": "call",
+   "from": "orch",
+   "to": "tools",
+   "label": "Chosen tools",
+   "variant": "emphasis"
+  },
+  {
+   "id": "plan",
+   "from": "orch",
+   "to": "llm",
+   "label": "Plan + write",
+   "variant": "security"
+  },
+  {
+   "id": "spend",
+   "from": "orch",
+   "to": "sqlite",
+   "label": "Check budget"
+  },
+  {
+   "id": "embed",
+   "from": "tools",
+   "to": "local",
+   "label": "Embed + score"
+  },
+  {
+   "id": "vec",
+   "from": "tools",
+   "to": "qdrant",
+   "label": "Hybrid search",
+   "variant": "emphasis"
+  },
+  {
+   "id": "cy",
+   "from": "tools",
+   "to": "neo",
+   "label": "Read-only Cypher",
+   "variant": "emphasis"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "Two databases on this computer",
+   "items": [
+    "Neo4j holds the family tree of 2 million animals, so a list of ants is complete.",
+    "Qdrant holds Wikipedia passages in an HNSW vector graph, so a search visits a small part of them."
+   ]
+  },
+  {
+   "dot": "rose",
+   "title": "What leaves the computer",
+   "items": [
+    "Only the question and the chosen records go to the OpenAI model, which writes the answer.",
+    "The model has no web search. Photos load from Wikimedia Commons."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1166 @@
+{
+  "species": {
+    "Beetles": 331983,
+    "Flies": 175891,
+    "Butterflies and moths": 169636,
+    "Ants, bees and wasps": 130750,
+    "True bugs": 102456,
+    "Other insects": 102102,
+    "Spiders and relatives": 98131,
+    "Snails and other molluscs": 89794,
+    "Crabs and other crustaceans": 69126,
+    "Fish": 37838,
+    "Worms": 17594,
+    "Reptiles": 12630,
+    "Birds": 10867,
+    "Amphibians": 8894,
+    "Mammals": 6351,
+    "Everything else": 126834
+  },
+  "status": {
+    "Mammals": {
+      "least concern": 3199,
+      "near threatened": 385,
+      "vulnerable": 540,
+      "endangered": 547,
+      "critically endangered": 221,
+      "extinct in the wild": 1,
+      "data deficient": 693
+    },
+    "Birds": {
+      "least concern": 8084,
+      "near threatened": 864,
+      "vulnerable": 617,
+      "endangered": 343,
+      "critically endangered": 181,
+      "extinct in the wild": 5,
+      "data deficient": 35
+    },
+    "Reptiles": {
+      "least concern": 5970,
+      "near threatened": 541,
+      "vulnerable": 584,
+      "endangered": 733,
+      "critically endangered": 407,
+      "extinct in the wild": 2,
+      "data deficient": 1315
+    },
+    "Amphibians": {
+      "least concern": 3332,
+      "near threatened": 410,
+      "vulnerable": 730,
+      "endangered": 1151,
+      "critically endangered": 711,
+      "extinct in the wild": 2,
+      "data deficient": 804
+    },
+    "Fish": {
+      "least concern": 15237,
+      "near threatened": 834,
+      "vulnerable": 1360,
+      "endangered": 1177,
+      "critically endangered": 716,
+      "extinct in the wild": 11,
+      "data deficient": 4513
+    },
+    "Ants, bees and wasps": {
+      "least concern": 243,
+      "near threatened": 52,
+      "vulnerable": 130,
+      "endangered": 35,
+      "critically endangered": 16,
+      "extinct in the wild": 0,
+      "data deficient": 113
+    },
+    "Butterflies and moths": {
+      "least concern": 896,
+      "near threatened": 76,
+      "vulnerable": 72,
+      "endangered": 61,
+      "critically endangered": 44,
+      "extinct in the wild": 0,
+      "data deficient": 49
+    },
+    "Beetles": {
+      "least concern": 521,
+      "near threatened": 109,
+      "vulnerable": 81,
+      "endangered": 129,
+      "critically endangered": 53,
+      "extinct in the wild": 0,
+      "data deficient": 497
+    },
+    "Spiders and relatives": {
+      "least concern": 74,
+      "near threatened": 21,
+      "vulnerable": 65,
+      "endangered": 95,
+      "critically endangered": 64,
+      "extinct in the wild": 0,
+      "data deficient": 49
+    },
+    "Snails and other molluscs": {
+      "least concern": 2963,
+      "near threatened": 643,
+      "vulnerable": 911,
+      "endangered": 556,
+      "critically endangered": 622,
+      "extinct in the wild": 13,
+      "data deficient": 1691
+    }
+  },
+  "known": {
+    "Mammals": {
+      "species": 6351,
+      "Article": 0.91828058573453,
+      "Photo": 0.5399149740198393,
+      "Status": 0.8795465281058101,
+      "Places": 0.9996850889623682
+    },
+    "Birds": {
+      "species": 10867,
+      "Article": 0.97331370203368,
+      "Photo": 0.9329161682156989,
+      "Status": 0.9320879727615717,
+      "Places": 0.9604306616361461
+    },
+    "Reptiles": {
+      "species": 12630,
+      "Article": 0.8752177355502772,
+      "Photo": 0.3986539984164687,
+      "Status": 0.7563737133808393,
+      "Places": 0.9368171021377673
+    },
+    "Amphibians": {
+      "species": 8894,
+      "Article": 0.7856982235214751,
+      "Photo": 0.4147740049471554,
+      "Status": 0.8027883966719136,
+      "Places": 0.4127501686530245
+    },
+    "Fish": {
+      "species": 37838,
+      "Article": 0.5155399334002855,
+      "Photo": 0.3292985887203341,
+      "Status": 0.6303715841217823,
+      "Places": 0.11168666420001057
+    },
+    "Ants, bees and wasps": {
+      "species": 130750,
+      "Article": 0.047885277246653916,
+      "Photo": 0.0682906309751434,
+      "Status": 0.004504780114722754,
+      "Places": 0.3498508604206501
+    },
+    "Butterflies and moths": {
+      "species": 169636,
+      "Article": 0.40682402320262206,
+      "Photo": 0.17610648683062557,
+      "Status": 0.007062180197599566,
+      "Places": 0.09057629276804452
+    },
+    "Beetles": {
+      "species": 331983,
+      "Article": 0.12978676618983503,
+      "Photo": 0.039884572402803756,
+      "Status": 0.004189973582984671,
+      "Places": 0.7415108604958688
+    },
+    "Spiders and relatives": {
+      "species": 98131,
+      "Article": 0.10505344896108264,
+      "Photo": 0.056506098990125445,
+      "Status": 0.003750089166522302,
+      "Places": 0.8875075154640226
+    },
+    "Snails and other molluscs": {
+      "species": 89794,
+      "Article": 0.3220816535625988,
+      "Photo": 0.19940085083635878,
+      "Status": 0.0823997149030002,
+      "Places": 0.011982983272824465
+    }
+  },
+  "ants": [
+    [
+      "Myrmicinae",
+      7268
+    ],
+    [
+      "Formicinae",
+      3322
+    ],
+    [
+      "Ponerinae",
+      1293
+    ],
+    [
+      "Dorylinae",
+      778
+    ],
+    [
+      "Dolichoderinae",
+      726
+    ],
+    [
+      "Ectatomminae",
+      305
+    ],
+    [
+      "Pseudomyrmecinae",
+      236
+    ],
+    [
+      "Proceratiinae",
+      173
+    ],
+    [
+      "Amblyoponinae",
+      148
+    ],
+    [
+      "Myrmeciinae",
+      94
+    ],
+    [
+      "Leptanillinae",
+      89
+    ],
+    [
+      "Agroecomyrmecinae",
+      2
+    ],
+    [
+      "Aneuretinae",
+      1
+    ],
+    [
+      "Apomyrminae",
+      1
+    ],
+    [
+      "Martialinae",
+      1
+    ],
+    [
+      "Paraponerinae",
+      1
+    ]
+  ],
+  "places": [
+    [
+      "Brazil",
+      33173
+    ],
+    [
+      "Australia",
+      31394
+    ],
+    [
+      "China",
+      30799
+    ],
+    [
+      "United States",
+      22212
+    ],
+    [
+      "Indonesia",
+      19389
+    ],
+    [
+      "India",
+      17582
+    ],
+    [
+      "Mexico",
+      15151
+    ],
+    [
+      "Madagascar",
+      11573
+    ],
+    [
+      "South Africa",
+      10821
+    ],
+    [
+      "Japan",
+      10742
+    ],
+    [
+      "Malaysia",
+      10377
+    ],
+    [
+      "Peru",
+      10331
+    ],
+    [
+      "Russia",
+      9728
+    ],
+    [
+      "Colombia",
+      9364
+    ],
+    [
+      "Turkey",
+      8849
+    ],
+    [
+      "New Zealand",
+      8715
+    ],
+    [
+      "Ecuador",
+      8640
+    ],
+    [
+      "Argentina",
+      8610
+    ],
+    [
+      "Philippines",
+      8553
+    ],
+    [
+      "Costa Rica",
+      8036
+    ]
+  ],
+  "lengths": [
+    [
+      1,
+      214777
+    ],
+    [
+      2,
+      64034
+    ],
+    [
+      3,
+      26942
+    ],
+    [
+      4,
+      17539
+    ],
+    [
+      5,
+      12999
+    ],
+    [
+      6,
+      8423
+    ],
+    [
+      7,
+      5302
+    ],
+    [
+      8,
+      3991
+    ],
+    [
+      9,
+      3269
+    ],
+    [
+      10,
+      2243
+    ],
+    [
+      11,
+      1564
+    ],
+    [
+      12,
+      1141
+    ],
+    [
+      13,
+      904
+    ],
+    [
+      14,
+      715
+    ],
+    [
+      15,
+      586
+    ],
+    [
+      16,
+      540
+    ],
+    [
+      17,
+      426
+    ],
+    [
+      18,
+      367
+    ],
+    [
+      19,
+      287
+    ],
+    [
+      20,
+      2718
+    ]
+  ],
+  "matched": {
+    "name": 3654,
+    "rejected": 4474,
+    "other ending": 10269,
+    "older name": 111901,
+    "None": 484575,
+    "name and rank": 524660,
+    "id": 1233576
+  },
+  "totals": {
+    "animals": 2003706,
+    "living_species": 1490877,
+    "extinct_species": 131647,
+    "edges": 3451883,
+    "articles": 372900,
+    "passages": 906723
+  },
+  "answers": {
+    "outcome": {
+      "memory": {
+        "right": 65,
+        "none": 24,
+        "wrong": 38
+      },
+      "vector": {
+        "right": 54,
+        "none": 60,
+        "wrong": 13
+      },
+      "hybrid": {
+        "right": 62,
+        "none": 53,
+        "wrong": 12
+      },
+      "agent": {
+        "right": 118,
+        "none": 8,
+        "wrong": 1
+      }
+    },
+    "category": {
+      "memory": {
+        "count species": 0.041666666666666664,
+        "description to animal": 0.5416666666666666,
+        "detail in the text": 1,
+        "filter a group": 0,
+        "how two are related": 0.4583333333333333,
+        "no answer": 1
+      },
+      "vector": {
+        "count species": 0.041666666666666664,
+        "description to animal": 0.625,
+        "detail in the text": 0.95,
+        "filter a group": 0,
+        "how two are related": 0,
+        "no answer": 0.95
+      },
+      "hybrid": {
+        "count species": 0.041666666666666664,
+        "description to animal": 0.9166666666666666,
+        "detail in the text": 0.95,
+        "filter a group": 0,
+        "how two are related": 0.041666666666666664,
+        "no answer": 0.95
+      },
+      "agent": {
+        "count species": 1,
+        "description to animal": 0.9583333333333334,
+        "detail in the text": 0.9,
+        "filter a group": 0.9333333333333333,
+        "how two are related": 0.7916666666666666,
+        "no answer": 1
+      }
+    },
+    "fame": {
+      "memory": {
+        "lesser-known": 0.15384615384615385,
+        "well-known": 0.3958333333333333
+      },
+      "vector": {
+        "lesser-known": 0.20512820512820512,
+        "well-known": 0.16666666666666666
+      },
+      "hybrid": {
+        "lesser-known": 0.28205128205128205,
+        "well-known": 0.2708333333333333
+      },
+      "agent": {
+        "lesser-known": 0.8974358974358975,
+        "well-known": 0.9375
+      }
+    },
+    "seconds": {
+      "memory": [
+        0.92,
+        1.03,
+        1.04,
+        1.06,
+        1.06,
+        1.07,
+        1.08,
+        1.09,
+        1.09,
+        1.1,
+        1.11,
+        1.11,
+        1.12,
+        1.13,
+        1.13,
+        1.14,
+        1.15,
+        1.17,
+        1.17,
+        1.17,
+        1.18,
+        1.18,
+        1.18,
+        1.18,
+        1.19,
+        1.2,
+        1.2,
+        1.21,
+        1.21,
+        1.22,
+        1.22,
+        1.22,
+        1.23,
+        1.23,
+        1.24,
+        1.24,
+        1.24,
+        1.24,
+        1.25,
+        1.25,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.27,
+        1.28,
+        1.29,
+        1.31,
+        1.31,
+        1.31,
+        1.31,
+        1.31,
+        1.32,
+        1.32,
+        1.32,
+        1.33,
+        1.33,
+        1.34,
+        1.34,
+        1.34,
+        1.35,
+        1.35,
+        1.35,
+        1.36,
+        1.37,
+        1.37,
+        1.39,
+        1.39,
+        1.4,
+        1.4,
+        1.41,
+        1.42,
+        1.42,
+        1.42,
+        1.43,
+        1.43,
+        1.43,
+        1.43,
+        1.43,
+        1.44,
+        1.44,
+        1.45,
+        1.45,
+        1.45,
+        1.45,
+        1.46,
+        1.46,
+        1.46,
+        1.49,
+        1.49,
+        1.5,
+        1.51,
+        1.53,
+        1.54,
+        1.54,
+        1.56,
+        1.56,
+        1.57,
+        1.6,
+        1.61,
+        1.61,
+        1.62,
+        1.66,
+        1.67,
+        1.72,
+        1.73,
+        1.73,
+        1.73,
+        1.77,
+        1.79,
+        1.8,
+        1.82,
+        1.83,
+        1.86,
+        1.86,
+        1.86,
+        1.95,
+        2.02,
+        2.14,
+        2.27,
+        2.28,
+        2.4,
+        2.43,
+        2.88,
+        2.92,
+        3.55
+      ],
+      "vector": [
+        1.0,
+        1.09,
+        1.09,
+        1.15,
+        1.16,
+        1.19,
+        1.2,
+        1.21,
+        1.21,
+        1.22,
+        1.23,
+        1.24,
+        1.24,
+        1.25,
+        1.26,
+        1.28,
+        1.28,
+        1.29,
+        1.31,
+        1.32,
+        1.32,
+        1.32,
+        1.32,
+        1.32,
+        1.32,
+        1.33,
+        1.34,
+        1.35,
+        1.35,
+        1.36,
+        1.36,
+        1.37,
+        1.37,
+        1.38,
+        1.39,
+        1.39,
+        1.4,
+        1.4,
+        1.41,
+        1.41,
+        1.41,
+        1.42,
+        1.42,
+        1.42,
+        1.43,
+        1.43,
+        1.44,
+        1.45,
+        1.46,
+        1.46,
+        1.46,
+        1.46,
+        1.47,
+        1.47,
+        1.48,
+        1.48,
+        1.48,
+        1.5,
+        1.51,
+        1.51,
+        1.51,
+        1.51,
+        1.52,
+        1.53,
+        1.53,
+        1.53,
+        1.54,
+        1.54,
+        1.55,
+        1.56,
+        1.57,
+        1.57,
+        1.57,
+        1.58,
+        1.59,
+        1.61,
+        1.61,
+        1.61,
+        1.62,
+        1.62,
+        1.62,
+        1.63,
+        1.63,
+        1.65,
+        1.66,
+        1.66,
+        1.67,
+        1.67,
+        1.69,
+        1.69,
+        1.7,
+        1.72,
+        1.74,
+        1.75,
+        1.75,
+        1.77,
+        1.78,
+        1.79,
+        1.79,
+        1.8,
+        1.8,
+        1.8,
+        1.81,
+        1.84,
+        1.86,
+        1.87,
+        1.93,
+        1.93,
+        1.94,
+        1.95,
+        1.95,
+        1.96,
+        1.97,
+        1.99,
+        1.99,
+        2.05,
+        2.1,
+        2.13,
+        2.14,
+        2.14,
+        2.17,
+        2.19,
+        2.19,
+        2.2,
+        2.22,
+        2.4,
+        3.09
+      ],
+      "hybrid": [
+        1.66,
+        1.74,
+        1.8,
+        1.82,
+        1.82,
+        1.89,
+        2.03,
+        2.04,
+        2.05,
+        2.06,
+        2.12,
+        2.13,
+        2.13,
+        2.17,
+        2.32,
+        2.34,
+        2.36,
+        2.41,
+        2.41,
+        2.43,
+        2.43,
+        2.46,
+        2.48,
+        2.5,
+        2.52,
+        2.56,
+        2.57,
+        2.59,
+        2.6,
+        2.6,
+        2.61,
+        2.63,
+        2.63,
+        2.64,
+        2.66,
+        2.66,
+        2.71,
+        2.71,
+        2.72,
+        2.74,
+        2.76,
+        2.78,
+        2.82,
+        2.83,
+        2.83,
+        2.84,
+        2.85,
+        2.87,
+        2.87,
+        2.88,
+        2.88,
+        2.89,
+        2.9,
+        2.93,
+        2.94,
+        2.96,
+        2.97,
+        2.97,
+        2.98,
+        2.98,
+        2.99,
+        3.0,
+        3.01,
+        3.04,
+        3.05,
+        3.06,
+        3.07,
+        3.08,
+        3.08,
+        3.08,
+        3.11,
+        3.12,
+        3.12,
+        3.13,
+        3.15,
+        3.15,
+        3.17,
+        3.18,
+        3.18,
+        3.19,
+        3.19,
+        3.2,
+        3.2,
+        3.22,
+        3.24,
+        3.24,
+        3.24,
+        3.25,
+        3.28,
+        3.28,
+        3.29,
+        3.3,
+        3.31,
+        3.33,
+        3.34,
+        3.37,
+        3.41,
+        3.43,
+        3.43,
+        3.45,
+        3.46,
+        3.47,
+        3.47,
+        3.51,
+        3.51,
+        3.54,
+        3.58,
+        3.6,
+        3.61,
+        3.68,
+        3.69,
+        3.83,
+        3.84,
+        3.88,
+        3.98,
+        4.02,
+        4.05,
+        4.13,
+        4.22,
+        4.4,
+        4.44,
+        4.44,
+        4.53,
+        4.66,
+        5.16,
+        5.34,
+        6.14
+      ],
+      "agent": [
+        1.47,
+        1.73,
+        1.89,
+        2.47,
+        2.74,
+        2.84,
+        2.88,
+        2.89,
+        2.96,
+        3.0,
+        3.04,
+        3.08,
+        3.13,
+        3.15,
+        3.2,
+        3.21,
+        3.3,
+        3.3,
+        3.39,
+        3.46,
+        3.49,
+        3.52,
+        3.53,
+        3.53,
+        3.55,
+        3.56,
+        3.61,
+        3.62,
+        3.71,
+        3.71,
+        3.72,
+        3.72,
+        3.75,
+        3.75,
+        3.81,
+        3.82,
+        3.88,
+        3.91,
+        4.02,
+        4.13,
+        4.18,
+        4.22,
+        4.25,
+        4.29,
+        4.3,
+        4.31,
+        4.33,
+        4.33,
+        4.38,
+        4.4,
+        4.41,
+        4.41,
+        4.41,
+        4.52,
+        4.69,
+        4.7,
+        4.73,
+        4.74,
+        4.74,
+        4.78,
+        4.79,
+        4.79,
+        4.84,
+        4.86,
+        4.9,
+        4.91,
+        4.91,
+        4.91,
+        4.92,
+        4.92,
+        4.94,
+        4.94,
+        4.96,
+        5.04,
+        5.05,
+        5.07,
+        5.21,
+        5.21,
+        5.24,
+        5.24,
+        5.27,
+        5.29,
+        5.4,
+        5.44,
+        5.45,
+        5.47,
+        5.5,
+        5.53,
+        5.53,
+        5.58,
+        5.59,
+        5.6,
+        5.61,
+        5.64,
+        5.67,
+        5.67,
+        5.68,
+        5.69,
+        5.72,
+        5.76,
+        5.8,
+        5.82,
+        5.86,
+        5.88,
+        5.9,
+        5.9,
+        5.91,
+        5.99,
+        6.06,
+        6.2,
+        6.22,
+        6.28,
+        6.29,
+        6.31,
+        6.34,
+        6.5,
+        6.52,
+        6.54,
+        6.58,
+        6.71,
+        6.81,
+        6.86,
+        6.95,
+        7.53,
+        7.81,
+        7.94,
+        8.18
+      ]
+    },
+    "size": {
+      "count species": 24,
+      "filter a group": 15,
+      "how two are related": 24,
+      "description to animal": 24,
+      "detail in the text": 20,
+      "no answer": 20
+    }
+  },
+  "ranks": {
+    "Vectors only": [
+      0.4583333333333333,
+      0.5416666666666666,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.75,
+      0.75,
+      0.75,
+      0.75
+    ],
+    "Keywords only": [
+      0.9166666666666666,
+      0.9583333333333334,
+      0.9583333333333334,
+      0.9583333333333334,
+      0.9583333333333334,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Both": [
+      0.7916666666666666,
+      0.9583333333333334,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Both, then reranked": [
+      0.9166666666666666,
+      0.9583333333333334,
+      0.9583333333333334,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "steps": [
+    {
+      "question": "What types of ants are there?",
+      "planner": 2118,
+      "resolve": 66,
+      "rank": 0,
+      "writer": 1695,
+      "check": 0,
+      "tool": 510
+    },
+    {
+      "question": "Which cats are endangered?",
+      "planner": 1303,
+      "resolve": 72,
+      "rank": 0,
+      "writer": 1299,
+      "check": 0,
+      "tool": 34
+    },
+    {
+      "question": "What dog breeds are there?",
+      "planner": 1427,
+      "resolve": 95,
+      "rank": 0,
+      "writer": 1085,
+      "check": 0,
+      "tool": 85
+    },
+    {
+      "question": "Tell me about the bullet ant",
+      "planner": 1669,
+      "resolve": 9,
+      "rank": 0,
+      "writer": 1976,
+      "check": 0,
+      "tool": 1183
+    },
+    {
+      "question": "What do pangolins eat?",
+      "planner": 1473,
+      "resolve": 18,
+      "rank": 0,
+      "writer": 1144,
+      "check": 0,
+      "tool": 1574
+    },
+    {
+      "question": "How long do Greenland sharks live?",
+      "planner": 1298,
+      "resolve": 10,
+      "rank": 0,
+      "writer": 1430,
+      "check": 0,
+      "tool": 2866
+    },
+    {
+      "question": "How are whales and hippos related?",
+      "planner": 1507,
+      "resolve": 49,
+      "rank": 0,
+      "writer": 1542,
+      "check": 0,
+      "tool": 2357
+    },
+    {
+      "question": "Which order of mammals has the most species?",
+      "planner": 2056,
+      "resolve": 6,
+      "rank": 0,
+      "writer": 1143,
+      "check": 0,
+      "tool": 71
+    },
+    {
+      "question": "Which animal can survive being frozen?",
+      "planner": 1470,
+      "rank": 0,
+      "writer": 1370,
+      "check": 0,
+      "tool": 2649
+    }
+  ],
+  "indexed": 67957
+}

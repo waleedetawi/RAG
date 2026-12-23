@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "diagram_type": "sequence",
+ "meta": {
+  "title": "One question through FaunaGraph",
+  "locale": "en",
+  "output": "docs/diagrams/question.html",
+  "quality_profile": "showcase"
+ },
+ "participants": [
+  {
+   "id": "user",
+   "type": "external",
+   "label": "User",
+   "sublabel": "Browser"
+  },
+  {
+   "id": "orch",
+   "type": "backend",
+   "label": "LangGraph",
+   "sublabel": "Orchestrator"
+  },
+  {
+   "id": "llm",
+   "type": "cloud",
+   "label": "gpt-6-luna",
+   "sublabel": "OpenAI API"
+  },
+  {
+   "id": "qd",
+   "type": "database",
+   "label": "Qdrant",
+   "sublabel": "Passages"
+  },
+  {
+   "id": "neo",
+   "type": "database",
+   "label": "Neo4j",
+   "sublabel": "Family tree"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m1",
+   "from": "user",
+   "to": "orch",
+   "y": 180,
+   "label": "tell me about bullet ants",
+   "variant": "emphasis"
+  },
+  {
+   "id": "m2",
+   "from": "orch",
+   "to": "llm",
+   "y": 214,
+   "label": "plan the tools",
+   "variant": "emphasis"
+  },
+  {
+   "id": "m3",
+   "from": "llm",
+   "to": "orch",
+   "y": 248,
+   "label": "facts and text",
+   "variant": "return"
+  },
+  {
+   "id": "m4",
+   "from": "orch",
+   "to": "qd",
+   "y": 282,
+   "label": "search inside this animal",
+   "variant": "emphasis"
+  },
+  {
+   "id": "m5",
+   "from": "qd",
+   "to": "orch",
+   "y": 316,
+   "label": "passages + record IDs",
+   "variant": "return"
+  },
+  {
+   "id": "m6",
+   "from": "orch",
+   "to": "neo",
+   "y": 350,
+   "label": "group, status, places",
+   "variant": "emphasis"
+  },
+  {
+   "id": "m7",
+   "from": "neo",
+   "to": "orch",
+   "y": 384,
+   "label": "stored facts",
+   "variant": "return"
+  },
+  {
+   "id": "m8",
+   "from": "orch",
+   "to": "llm",
+   "y": 418,
+   "label": "write from evidence",
+   "variant": "emphasis"
+  },
+  {
+   "id": "m9",
+   "from": "llm",
+   "to": "orch",
+   "y": 452,
+   "label": "draft + citations",
+   "variant": "return"
+  },
+  {
+   "id": "m10",
+   "from": "orch",
+   "to": "user",
+   "y": 486,
+   "label": "answer + proof",
+   "variant": "return"
+  }
+ ],
+ "activations": [
+  {
+   "participant": "orch",
+   "from": 180,
+   "to": 486
+  },
+  {
+   "participant": "llm",
+   "from": 214,
+   "to": 248
+  },
+  {
+   "participant": "qd",
+   "from": 282,
+   "to": 316
+  },
+  {
+   "participant": "neo",
+   "from": 350,
+   "to": 384
+  },
+  {
+   "participant": "llm",
+   "from": 418,
+   "to": 452
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "How the proof works",
+   "items": [
+    "Every claim points to a numbered record, and the page can read that record back from the database.",
+    "Hiding the records and asking again removes them from both databases for that one question."
+   ]
+  }
+ ]
+}

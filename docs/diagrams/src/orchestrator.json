@@ -1,0 +1,281 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "FaunaGraph LangGraph orchestrator",
+  "locale": "en",
+  "output": "docs/diagrams/orchestrator.html",
+  "quality_profile": "showcase",
+  "legend": {
+   "entries": {
+    "backend": {
+     "label": "Agent step"
+    },
+    "database": {
+     "label": "Retrieval tool"
+    },
+    "security": {
+     "label": "Check or safe exit"
+    },
+    "frontend": {
+     "label": "Result"
+    }
+   }
+  }
+ },
+ "layout": {
+  "mode": "grid",
+  "gapX": 100,
+  "gapY": 70
+ },
+ "components": [
+  {
+   "id": "guard",
+   "type": "security",
+   "label": "Budget guard",
+   "sublabel": "Cache + spend cap",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "planner",
+   "type": "backend",
+   "label": "Planner",
+   "sublabel": "LLM call 1",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "resolve",
+   "type": "backend",
+   "label": "Resolver",
+   "sublabel": "Names to animals",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "clarify",
+   "type": "security",
+   "label": "Ask which one",
+   "sublabel": "Pauses the run",
+   "row": 0,
+   "col": 3
+  },
+  {
+   "id": "passages",
+   "type": "database",
+   "label": "Text search",
+   "sublabel": "Dense + BM25",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "graph",
+   "type": "database",
+   "label": "List a group",
+   "sublabel": "Complete lists",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "themes",
+   "type": "database",
+   "label": "Facts + compare",
+   "sublabel": "One or two animals",
+   "row": 1,
+   "col": 3
+  },
+  {
+   "id": "rank",
+   "type": "backend",
+   "label": "Fuse + rerank",
+   "sublabel": "Local model",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "widen",
+   "type": "backend",
+   "label": "Widen search",
+   "sublabel": "Once, no LLM",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "gate",
+   "type": "security",
+   "label": "Evidence gate",
+   "sublabel": "Enough support?",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "abstain",
+   "type": "security",
+   "label": "Say not found",
+   "sublabel": "No guessing",
+   "row": 3,
+   "col": 3
+  },
+  {
+   "id": "done",
+   "type": "frontend",
+   "label": "Cited answer",
+   "sublabel": "Sent to user",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "cite",
+   "type": "security",
+   "label": "Citation check",
+   "sublabel": "One rewrite max",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "write",
+   "type": "backend",
+   "label": "Writer",
+   "sublabel": "LLM call 2",
+   "row": 4,
+   "col": 2
+  }
+ ],
+ "connections": [
+  {
+   "id": "e1",
+   "from": "guard",
+   "to": "planner",
+   "label": "in budget",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e2",
+   "from": "planner",
+   "to": "resolve",
+   "label": "tool plan",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e13",
+   "from": "resolve",
+   "to": "clarify",
+   "label": "ambiguous",
+   "variant": "security"
+  },
+  {
+   "id": "e3",
+   "from": "resolve",
+   "to": "passages",
+   "label": "describe",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e4",
+   "from": "resolve",
+   "to": "graph",
+   "label": "types of",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e5",
+   "from": "resolve",
+   "to": "themes",
+   "label": "facts",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e17",
+   "from": "passages",
+   "to": "graph",
+   "label": "animal"
+  },
+  {
+   "id": "e6",
+   "from": "passages",
+   "to": "rank",
+   "label": "passages",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e7",
+   "from": "graph",
+   "to": "rank",
+   "label": "totals",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e8",
+   "from": "themes",
+   "to": "rank",
+   "label": "facts",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e9",
+   "from": "rank",
+   "to": "gate",
+   "label": "top evidence",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e15",
+   "from": "gate",
+   "to": "widen",
+   "label": "weak"
+  },
+  {
+   "id": "e16",
+   "from": "widen",
+   "to": "passages",
+   "label": "retry"
+  },
+  {
+   "id": "e14",
+   "from": "gate",
+   "to": "abstain",
+   "label": "weak again",
+   "variant": "security"
+  },
+  {
+   "id": "e10",
+   "from": "gate",
+   "to": "write",
+   "label": "enough",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e11",
+   "from": "write",
+   "to": "cite",
+   "label": "draft",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e12",
+   "from": "cite",
+   "to": "done",
+   "label": "valid",
+   "variant": "emphasis"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "Tools run in parallel or in order",
+   "items": [
+    "The planner picks one tool or several, and LangGraph runs independent ones side by side.",
+    "When an animal is described but not named, text search finds it and hands it to the other tools."
+   ]
+  },
+  {
+   "dot": "rose",
+   "title": "Bounded loops",
+   "items": [
+    "Weak evidence allows one wider search before the system says not found.",
+    "A failed citation check allows one rewrite, so a question never uses more than three LLM calls."
+   ]
+  }
+ ]
+}

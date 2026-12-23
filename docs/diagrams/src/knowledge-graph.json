@@ -1,0 +1,113 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "FaunaGraph family tree model",
+  "locale": "en",
+  "output": "docs/diagrams/knowledge-graph.html",
+  "quality_profile": "showcase",
+  "legend": {
+   "mode": "hidden"
+  }
+ },
+ "layout": {
+  "mode": "auto"
+ },
+ "components": [
+  {
+   "id": "group",
+   "type": "backend",
+   "label": "Group",
+   "sublabel": "Class to genus"
+  },
+  {
+   "id": "every",
+   "type": "messagebus",
+   "label": "Everyday group",
+   "sublabel": "Fish, bee, monkey"
+  },
+  {
+   "id": "species",
+   "type": "frontend",
+   "label": "Species",
+   "sublabel": "Living or extinct"
+  },
+  {
+   "id": "breed",
+   "type": "frontend",
+   "label": "Breed",
+   "sublabel": "Dogs, cats, horses"
+  },
+  {
+   "id": "passage",
+   "type": "database",
+   "label": "Passage",
+   "sublabel": "Stored in Qdrant"
+  },
+  {
+   "id": "place",
+   "type": "external",
+   "label": "Place",
+   "sublabel": "Country or region"
+  },
+  {
+   "id": "food",
+   "type": "external",
+   "label": "Food",
+   "sublabel": "What it eats"
+  },
+  {
+   "id": "habitat",
+   "type": "external",
+   "label": "Habitat",
+   "sublabel": "Forest, reef"
+  }
+ ],
+ "connections": [
+  {
+   "id": "k1",
+   "from": "every",
+   "to": "group",
+   "label": "INCLUDES"
+  },
+  {
+   "id": "k2",
+   "from": "species",
+   "to": "group",
+   "label": "IN_GROUP",
+   "variant": "emphasis"
+  },
+  {
+   "id": "k3",
+   "from": "breed",
+   "to": "group",
+   "label": "IN_GROUP",
+   "variant": "emphasis"
+  },
+  {
+   "id": "k4",
+   "from": "passage",
+   "to": "species",
+   "label": "same animal ID",
+   "variant": "dashed"
+  },
+  {
+   "id": "k5",
+   "from": "species",
+   "to": "place",
+   "label": "LIVES_IN"
+  },
+  {
+   "id": "k6",
+   "from": "species",
+   "to": "food",
+   "label": "EATS"
+  },
+  {
+   "id": "k7",
+   "from": "species",
+   "to": "habitat",
+   "label": "HAS_HABITAT"
+  }
+ ]
+}

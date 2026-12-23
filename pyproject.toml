@@ -1,0 +1,63 @@
+[project]
+name = "faunagraph"
+version = "0.1.0"
+description = "Answers about animals from a local database, with proof"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "fastapi>=0.168.4",
+    "fastembed>=0.10.0",
+    "httpx>=0.29.0",
+    "huggingface-hub>=2.8.0",
+    "langchain-core>=1.9.6",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.5",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "neo4j>=6.4.1",
+    "numpy>=2.5.5",
+    "openai>=3.74.1",
+    "pyarrow>=27.0.0",
+    "pydantic-settings>=2.16.4",
+    "qdrant-client>=1.21.0",
+    "typer>=0.29.5",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+faunagraph = "faunagraph.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/faunagraph"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S106"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers -m 'not integration and not paid'"
+markers = ["integration: needs the Docker databases running", "paid: makes a few real OpenAI calls (under $0.01)"]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pyarrow-stubs>=26.0.1.20261221",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+# Only for redrawing the plots in the README.
+plots = ["matplotlib>=3.10", "scikit-learn>=1.7"]
